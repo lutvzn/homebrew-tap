@@ -7,23 +7,23 @@ class Oplusplus < Formula
     depends_on macos: :sequoia
 
     on_arm do
-      url "https://github.com/lutvzn/oplusplus/releases/download/v0.6.2/opp-0.6.2-macos-arm64.tar.xz"
-      sha256 "15c64a057e81d6bbbb7ee74fd110d787d2aef7eeb96ba95eaab5df14608089bb"
+      url "https://github.com/lutvzn/oplusplus/releases/download/v0.7/opp-0.7-macos-arm64.tar.xz"
+      sha256 "bcfefc707bfa7ca00b406592ff1535728251388dff623eb0900f6267dc2bb6d7"
     end
     on_intel do
-      url "https://github.com/lutvzn/oplusplus/releases/download/v0.6.2/opp-0.6.2-macos-x86_64.tar.xz"
-      sha256 "48e456346a6a4e389d24037107e9982c3912b2e560efe14bd4148d7e3251de37"
+      url "https://github.com/lutvzn/oplusplus/releases/download/v0.7/opp-0.7-macos-x86_64.tar.xz"
+      sha256 "7fb0dd8142c5ec4a56e1c4217ef997fcbc02447438edfb717805f3fc35c41c99"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/lutvzn/oplusplus/releases/download/v0.6.2/opp-0.6.2-linux-arm64.tar.xz"
-      sha256 "6b0e7724abca0372584577077571dc56fa0e27de8db9024162df5265065d5d55"
+      url "https://github.com/lutvzn/oplusplus/releases/download/v0.7/opp-0.7-linux-arm64.tar.xz"
+      sha256 "fda58bf02749408d769e2192f3d27c33b5151332ea844cfbe0053ab82625422d"
     end
     on_intel do
-      url "https://github.com/lutvzn/oplusplus/releases/download/v0.6.2/opp-0.6.2-linux-x86_64.tar.xz"
-      sha256 "e775a7a8a3f4bab06ada6aa0128a9471cad48551a244e42c5673b2a490ce6418"
+      url "https://github.com/lutvzn/oplusplus/releases/download/v0.7/opp-0.7-linux-x86_64.tar.xz"
+      sha256 "ab241a3ee486f8724ba3750016d56c9ac7b2836540298ef7dac546122f9fb641"
     end
   end
 
