@@ -7,4 +7,4 @@ brew install lutvzn/tap/oplusplus
 opp -v
 ```
 
-`brew upgrade oplusplus` gets a new version. Please report problems [there](https://github.com/lutvzn/oplusplus/issues), in O++'s own repository.
+`brew upgrade oplusplus` gets a new version. Please report problems [there](https://github.com/oplusplus/oplusplus/issues), in O++'s own repository.
